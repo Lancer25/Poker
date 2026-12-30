@@ -17,6 +17,6 @@
     "ws": "^8.23.4"
   },
   "devDependencies": {
-    "lucide-static": "^1.54.0"
+    "lucide-static": "^1.96.0"
   }
 }
